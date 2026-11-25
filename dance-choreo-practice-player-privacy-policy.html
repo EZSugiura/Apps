@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プライバシーポリシー | ダンス振付け練習用動画プレイヤー (Dance Choreo Practice Player)</title>
+  <meta name="description" content="Androidアプリ「ダンス振付け練習用動画プレイヤー（Dance Choreo Practice Player）」のプライバシーポリシーです。端末内データ処理、カメラ・マイク権限、有料プラン（Proプラン）、広告配信（AdMob/UMP）について説明します。">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f7fa;
+      --card: #ffffff;
+      --surface-sub: #f0f4f8;
+      --border: #dce3ec;
+      --text: #1b222c;
+      --muted: #566376;
+      --accent: #00896f;
+      --accent-soft: rgba(0, 137, 111, 0.1);
+      --shadow: 0 8px 28px rgba(15, 23, 42, 0.06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e1015;
+        --card: #161922;
+        --surface-sub: #1d222e;
+        --border: #283042;
+        --text: #eaecef;
+        --muted: #a7b0c0;
+        --accent: #00d4aa;
+        --accent-soft: rgba(0, 212, 170, 0.12);
+        --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 28px 16px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic UI", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.8;
+      font-size: 16px;
+    }
+
+    .container {
+      max-width: 840px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      padding: 36px 28px;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 24px 18px;
+      }
+    }
+
+    .top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .app-badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      background: var(--surface-sub);
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .lang-btn.active {
+        color: #0e1015;
+      }
+    }
+
+    header.policy-header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 26px;
+      line-height: 1.35;
+      color: var(--text);
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .summary-box {
+      background: var(--surface-sub);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 28px;
+    }
+
+    .summary-box h2 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      border: none;
+      padding: 0;
+      color: var(--accent);
+    }
+
+    .summary-box ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    h2 {
+      margin-top: 32px;
+      margin-bottom: 12px;
+      font-size: 19px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+      color: var(--text);
+    }
+
+    h3 {
+      margin-top: 18px;
+      margin-bottom: 8px;
+      font-size: 16px;
+      color: var(--accent);
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul {
+      margin: 0 0 14px;
+      padding-left: 22px;
+    }
+
+    li + li {
+      margin-top: 6px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 18px;
+      font-size: 14px;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-sub);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    @media (max-width: 600px) {
+      th {
+        white-space: normal;
+      }
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--surface-sub);
+      padding: 2px 6px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .contact-box {
+      background: var(--surface-sub);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-top: 12px;
+    }
+
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    [data-lang-section][hidden] {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <span class="app-badge">Android App Privacy Policy</span>
+      <div class="lang-switch" role="group" aria-label="Language switch">
+        <button type="button" class="lang-btn active" id="btn-ja" onclick="setLang('ja')">日本語</button>
+        <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </div>
+
+    <!-- ==================== 日本語 ==================== -->
+    <article data-lang-section="ja" lang="ja">
+      <header class="policy-header">
+        <h1>プライバシーポリシー</h1>
+        <p class="meta">
+          アプリ名：ダンス振付け練習用動画プレイヤー（英語名：Dance Choreo Practice Player）<br>
+          制定日・最終更新日：2026年11月25日
+        </p>
+      </header>
+
+      <p>
+        本プライバシーポリシーは、Androidアプリ「ダンス振付け練習用動画プレイヤー」（以下「本アプリ」）におけるユーザーデータの取り扱い、権限の利用目的、有料プラン（アプリ内課金・定期購入）および広告配信に関する事項を定めるものです。本アプリは13歳以上のユーザーを対象としています。
+      </p>
+
+      <div class="summary-box">
+        <h2>要点まとめ</h2>
+        <ul>
+          <li>本アプリはアカウント登録や独自サーバーへの動画アップロードを行いません。</li>
+          <li>選択したダンス動画、波形・BPM解析、フレームキャッシュ、自撮り録画はすべて端末内のみで処理・保存されます。</li>
+          <li>有料機能（<strong>Proプラン</strong>：買い切り／月額定期購入）は Google Play Billing を通じて安全に処理されます。</li>
+          <li>無料版では広告配信（Google AdMob）および同意管理（Google UMP）を利用しますが、Proプラン購入済みの場合は広告 SDK の読み込み自体を停止します。</li>
+        </ul>
+      </div>
+
+      <h2>1. 端末内の動画・カメラ・音声データの取り扱い</h2>
+      <ul>
+        <li><strong>ローカル動画の読み込み：</strong>本アプリは、ユーザーがフォトピッカーまたはファイル選択から指定した端末内の動画ファイルのみを参照します。外部の動画配信サービスには接続しません。</li>
+        <li><strong>端末内での解析・キャッシュ処理：</strong>ファイルの同一性確認（ハッシュ計算）、音声波形・BPM・拍位置の解析、タイムライン用サムネイル生成、静止画フレームキャッシュはすべて端末内のみで処理・保存され、外部サーバーへ送信されることはありません。</li>
+        <li><strong>設定・練習データの保存：</strong>動画ごとのマーカー、A-Bループ設定、BPM設定、先読み枠設定、録画メタデータおよびアプリ設定は、端末内のアプリ専用データベース・設定領域に保存されます（端末のOS標準バックアップ設定が有効な場合、Googleのバックアップ機能の対象となることがあります）。これらのデータはアプリ内の削除操作またはアプリアンインストールにより削除できます。</li>
+        <li><strong>カメラおよびマイク（録音）権限：</strong>カメラ（<code>CAMERA</code>）およびマイク（<code>RECORD_AUDIO</code>）権限は、先読み枠のカメラプレビュー、オーバーレイ表示のカメラ映像、および自撮り録画機能（Proプラン機能）を使用する際にのみ利用されます。</li>
+        <li><strong>自撮り録画データの保存と書き出し：</strong>録画した動画はアプリ専用領域（端末内）に保存されます。ユーザーが明示的に「ギャラリーに保存」（端末内の <code>Movies/DancePracticePlayer</code> フォルダへ書き出し。Android 9以下ではストレージ書き込み権限を使用）または「共有」を選択しない限り、他アプリや外部へ送信されることはありません。</li>
+      </ul>
+
+      <h2>2. 有料機能・アプリ内課金（Proプラン）</h2>
+      <p>本アプリは基本機能を無料で提供し、追加機能および広告非表示を利用できる有料プラン「<strong>Proプラン</strong>」を提供しています。</p>
+      <ul>
+        <li><strong>Proプランに含まれる主な有料機能：</strong>
+          <ul>
+            <li>アプリ内すべての広告（アプリ起動時広告・バナー広告）の完全非表示</li>
+            <li>自撮りカメラプレビューおよび自撮り録画（REC）・比較再生機能</li>
+            <li>オーバーレイ表示（カメラ映像または保存動画の半透明重ね合わせ）</li>
+            <li>先読み枠での動画比較（見本動画と別動画の同時刻再生）</li>
+          </ul>
+        </li>
+        <li><strong>提供プランの種類：</strong>
+          <ul>
+            <li><strong>買い切り（永続）プラン</strong>（製品ID：<code>pro_lifetime</code> ※従来の広告削除アイテム <code>remove_ads</code> 購入済みの場合も同等に有効となります）</li>
+            <li><strong>月額プラン（定期購入）</strong>（製品ID：<code>pro_monthly</code>）：Google Play の定期購入として自動更新されます。解約は Google Play ストアの「お支払いと定期購入」からいつでも行えます。</li>
+          </ul>
+        </li>
+        <li><strong>決済情報の取り扱い：</strong>購入処理、価格表示（お住まいの地域・通貨に応じた価格）、定期購入の管理、および「購入を復元」機能による購入履歴の確認はすべて <strong>Google Play Billing</strong> を通じて行われます。開発者がクレジットカード番号や口座情報などの決済情報を直接取得・保存することはありません。</li>
+      </ul>
+
+      <h2>3. 広告配信（Google AdMob）および同意管理（Google UMP）</h2>
+      <p>無料版の本アプリでは、広告配信（アプリ起動時広告およびバナー広告）のために <strong>Google Mobile Ads SDK（Google AdMob）</strong> を使用しています。また、EEA（欧州経済領域）・英国・スイス等の対象地域では <strong>Google User Messaging Platform（UMP）</strong> を用いて同意確認を行います。</p>
+      <ul>
+        <li>無料版のご利用時、Google AdMob SDK は広告の配信・最適化・効果測定・不正防止のため、広告 ID（<code>AD_ID</code>）、IPアドレス、端末情報、アプリの操作履歴（広告の表示・タップ等）、クラッシュ・診断情報などを自動的に収集・送信する場合があります（通信は HTTPS/TLS で暗号化されます）。</li>
+        <li>対象地域のユーザーは、アプリ設定画面の「プライバシーと同意の設定」から、いつでも広告の同意設定を変更・見直しできます。</li>
+        <li><strong>Proプラン（または広告削除）をご購入済みの場合は、Google Mobile Ads SDK の初期化・読み込み自体を行いません。</strong></li>
+        <li>Google によるデータ利用の詳細は、<a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google の広告に関するポリシー</a> および <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google プライバシーポリシー</a> をご確認ください。</li>
+      </ul>
+
+      <h2>4. 権限（パーミッション）一覧</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>権限</th>
+            <th>利用目的</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>インターネット / ネットワーク状態<br>(<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</td>
+            <td>無料版における広告配信・同意管理（AdMob / UMP）、および Google Play Billing による有料プラン購入・復元処理のために使用します。開発者の独自サーバーへのデータ送信には使用しません。</td>
+          </tr>
+          <tr>
+            <td>広告 ID (<code>AD_ID</code>)</td>
+            <td>無料版において Google AdMob が広告配信および不正対策を行うために使用します（Proプラン購入時は広告 SDK を停止します）。</td>
+          </tr>
+          <tr>
+            <td>アプリ内課金 (<code>BILLING</code>)</td>
+            <td>Proプラン（買い切り・月額定期購入）の購入および購入状態の復元に使用します。</td>
+          </tr>
+          <tr>
+            <td>カメラ (<code>CAMERA</code>)</td>
+            <td>練習画面でのカメラプレビュー、カメラオーバーレイ表示、および自撮り録画に使用します（映像は端末内のみで利用）。</td>
+          </tr>
+          <tr>
+            <td>マイク (<code>RECORD_AUDIO</code>)</td>
+            <td>自撮り録画時に音声を録音するために使用します（音声は端末内のみに保存）。</td>
+          </tr>
+          <tr>
+            <td>ストレージ書き込み<br>(<code>WRITE_EXTERNAL_STORAGE</code> / Android 9以下)</td>
+            <td>ユーザーが明示的に「ギャラリーに保存」を実行した際、録画動画を <code>Movies/DancePracticePlayer</code> へ書き出すために使用します。</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>5. お子様のプライバシーについて</h2>
+      <p>本アプリは13歳以上のユーザーを対象としており、13歳未満のお子様から意図的に個人情報を収集することはありません。</p>
+
+      <h2>6. プライバシーポリシーの変更</h2>
+      <p>法令の改正や本アプリの機能追加・変更に伴い、本プライバシーポリシーの内容を改定する場合があります。重要な変更がある場合は、本ページの更新およびアプリ内またはストアページ等でお知らせします。</p>
+
+      <h2>7. お問い合わせ</h2>
+      <p>本プライバシーポリシーや本アプリのデータ取り扱いに関するお問い合わせは、以下のメールアドレスまでご連絡ください。</p>
+      <div class="contact-box">
+        <strong>開発者連絡先メールアドレス：</strong><br>
+        <a href="mailto:ez_games@ymail.ne.jp">ez_games@ymail.ne.jp</a>
+      </div>
+    </article>
+
+    <!-- ==================== English ==================== -->
+    <article data-lang-section="en" lang="en" hidden>
+      <header class="policy-header">
+        <h1>Privacy Policy</h1>
+        <p class="meta">
+          App Name: Dance Choreo Practice Player (Japanese: ダンス振付け練習用動画プレイヤー)<br>
+          Effective / Last Updated: November 25, 2026
+        </p>
+      </header>
+
+      <p>
+        This Privacy Policy explains how "Dance Choreo Practice Player" (the "App") handles user data, device permissions, paid features (Pro Plan / In-App Purchases &amp; Subscriptions), and advertising. This App is intended for users aged 13 and older.
+      </p>
+
+      <div class="summary-box">
+        <h2>Key Highlights</h2>
+        <ul>
+          <li>The App does not require user accounts and does not upload your videos to any developer server.</li>
+          <li>Selected dance videos, waveform/BPM analysis, thumbnail/frame caches, and self-recordings are processed and stored strictly on your device.</li>
+          <li>Paid features (<strong>Pro Plan</strong>: Lifetime one-time purchase or Monthly subscription) are securely processed via Google Play Billing.</li>
+          <li>The free version uses Google AdMob and Google User Messaging Platform (UMP) for ads and consent management. When the Pro Plan is active, the AdMob SDK is not initialized or loaded.</li>
+        </ul>
+      </div>
+
+      <h2>1. Handling of Videos, Camera, and Audio Data</h2>
+      <ul>
+        <li><strong>Local Video Access:</strong> The App accesses only local video files on your device that you explicitly select via the system Photo Picker or File Picker. It does not connect to external streaming services.</li>
+        <li><strong>On-Device Processing &amp; Caching:</strong> File hash verification, audio waveform generation, BPM/beat detection, timeline thumbnails, and still-frame caches are processed and stored solely on your device and are never transmitted to external servers.</li>
+        <li><strong>App Settings &amp; Practice Data:</strong> Per-video markers, A-B loop settings, BPM settings, lookahead slot configurations, recording metadata, and app preferences are stored in local device storage (Room database and DataStore). Standard Android backup rules may apply if enabled on your device. You can delete this data by removing items in the App or uninstalling the App.</li>
+        <li><strong>Camera and Microphone Permissions:</strong> <code>CAMERA</code> and <code>RECORD_AUDIO</code> permissions are used only when you use the camera preview in a lookahead slot, camera overlay mode, or 720p self-recording (Pro feature).</li>
+        <li><strong>Self-Recordings Storage &amp; Export:</strong> Recorded videos are saved in the App's private storage on your device. They are never shared externally unless you explicitly choose "Save to gallery" (exporting to <code>Movies/DancePracticePlayer</code>; uses <code>WRITE_EXTERNAL_STORAGE</code> on Android 9 and lower) or "Share".</li>
+      </ul>
+
+      <h2>2. Paid Features &amp; In-App Purchases (Pro Plan)</h2>
+      <p>The App offers core practice features for free and provides a paid upgrade ("<strong>Pro Plan</strong>") that unlocks additional features and removes all ads.</p>
+      <ul>
+        <li><strong>Pro Plan Features:</strong>
+          <ul>
+            <li>Complete removal of all ads (App Open ads and Banner ads)</li>
+            <li>Selfie camera preview, self-recording (REC), and side-by-side comparison playback</li>
+            <li>Overlay view (translucent live camera feed or saved video overlay)</li>
+            <li>Video comparison inside a lookahead slot (synchronized playback with another video)</li>
+          </ul>
+        </li>
+        <li><strong>Available Plans:</strong>
+          <ul>
+            <li><strong>Lifetime (One-time Purchase)</strong> (Product ID: <code>pro_lifetime</code>; legacy <code>remove_ads</code> purchases also unlock Pro Plan features)</li>
+            <li><strong>Monthly Plan (Auto-Renewing Subscription)</strong> (Product ID: <code>pro_monthly</code>): Renews automatically via Google Play. You can cancel anytime in Google Play under "Payments &amp; subscriptions".</li>
+          </ul>
+        </li>
+        <li><strong>Payment Data:</strong> All purchases, localized pricing, subscription management, and purchase restoration ("Restore") are handled exclusively by <strong>Google Play Billing</strong>. The developer never collects or stores your credit card details or payment credentials.</li>
+      </ul>
+
+      <h2>3. Advertising (Google AdMob) &amp; Consent Management (Google UMP)</h2>
+      <p>The free version of the App uses <strong>Google Mobile Ads SDK (AdMob)</strong> to display App Open and Banner ads, and <strong>Google User Messaging Platform (UMP)</strong> to obtain user consent where required (such as in the EEA, UK, and Switzerland).</p>
+      <ul>
+        <li>In the free version, Google AdMob SDK may automatically collect and transmit identifiers such as the Advertising ID (<code>AD_ID</code>), IP address, device information, app interactions (ad impressions/taps), and crash/diagnostic data for ad delivery, measurement, and fraud prevention. All such transmissions are encrypted via HTTPS/TLS.</li>
+        <li>Users in applicable regions can review or change their consent choices anytime via "Privacy &amp; Consent Settings" in the App's Settings screen.</li>
+        <li><strong>When the Pro Plan (or Remove Ads) is purchased, the Google Mobile Ads SDK is neither initialized nor loaded.</strong></li>
+        <li>For more information on how Google uses data, please review <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google's Advertising Policies</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</li>
+      </ul>
+
+      <h2>4. Permissions Summary</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Permission</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Network Access<br>(<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</td>
+            <td>Used solely for AdMob advertising / UMP consent in the free version and Google Play Billing for Pro Plan purchases/restoration. Not used to upload user videos to developer servers.</td>
+          </tr>
+          <tr>
+            <td>Advertising ID (<code>AD_ID</code>)</td>
+            <td>Used by Google AdMob in the free version for ad delivery and fraud prevention (AdMob SDK is disabled when Pro Plan is active).</td>
+          </tr>
+          <tr>
+            <td>In-App Billing (<code>BILLING</code>)</td>
+            <td>Used to process and restore Pro Plan one-time purchases and subscriptions via Google Play.</td>
+          </tr>
+          <tr>
+            <td>Camera (<code>CAMERA</code>)</td>
+            <td>Used for live camera preview, camera overlay, and self-recording on your device.</td>
+          </tr>
+          <tr>
+            <td>Microphone (<code>RECORD_AUDIO</code>)</td>
+            <td>Used to record audio during self-recording on your device.</td>
+          </tr>
+          <tr>
+            <td>External Storage Write<br>(<code>WRITE_EXTERNAL_STORAGE</code> / Android 9 &amp; below)</td>
+            <td>Used only when you explicitly tap "Save to gallery" to export a recording to <code>Movies/DancePracticePlayer</code>.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>5. Children's Privacy</h2>
+      <p>This App is intended for users aged 13 and above and does not knowingly collect personal information from children under 13.</p>
+
+      <h2>6. Changes to This Privacy Policy</h2>
+      <p>We may update this Privacy Policy from time to time to reflect legal requirements or changes in App functionality. Updates will be posted on this page with a revised "Last Updated" date.</p>
+
+      <h2>7. Contact Us</h2>
+      <p>If you have any questions regarding this Privacy Policy or data handling in the App, please contact us at:</p>
+      <div class="contact-box">
+        <strong>Developer Contact Email:</strong><br>
+        <a href="mailto:ez_games@ymail.ne.jp">ez_games@ymail.ne.jp</a>
+      </div>
+    </article>
+
+    <footer>
+      &copy; 2026 EZSugiura — Dance Choreo Practice Player
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var sections = document.querySelectorAll('[data-lang-section]');
+      sections.forEach(function (el) {
+        el.hidden = el.getAttribute('data-lang-section') !== lang;
+      });
+      document.getElementById('btn-ja').classList.toggle('active', lang === 'ja');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.documentElement.lang = lang;
+    }
+
+    (function initLang() {
+      var params = new URLSearchParams(window.location.search);
+      var qLang = params.get('lang');
+      if (qLang === 'en' || qLang === 'ja') {
+        setLang(qLang);
+        return;
+      }
+      var navLang = (navigator.language || 'ja').toLowerCase();
+      if (!navLang.startsWith('ja')) {
+        setLang('en');
+      } else {
+        setLang('ja');
+      }
+    })();
+  </script>
+</body>
+</html>
